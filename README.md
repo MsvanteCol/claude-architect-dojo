@@ -50,3 +50,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 Not affiliated with or endorsed by Anthropic. The questions are original, written from public study guides and
 Anthropic's public documentation. They are not real exam questions, and some answers may differ from the official exam.
+
+## License
+
+[MIT](LICENSE)
